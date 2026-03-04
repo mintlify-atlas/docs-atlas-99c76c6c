@@ -1,0 +1,185 @@
+{
+  "projectType": "saas",
+  "projectName": "AutoGPT",
+  "projectDescription": "A powerful platform for creating, deploying, and managing continuous AI agents that automate complex workflows.",
+  "theme": "palm",
+  "primaryColor": "#6349ec",
+  "lightColor": "#0c0f49",
+  "darkColor": "#8524fb",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Platform",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "platform-overview"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/agent-builder",
+              "features/workflow-management",
+              "features/marketplace",
+              "features/monitoring"
+            ]
+          },
+          {
+            "group": "Building Agents",
+            "pages": [
+              "building/create-agent",
+              "building/blocks-overview",
+              "building/connecting-blocks",
+              "building/testing-agents"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/self-hosting",
+              "deployment/docker-setup",
+              "deployment/cloud-hosting",
+              "deployment/configuration"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "integrations/overview",
+              "integrations/oauth-setup",
+              "integrations/api-keys",
+              "integrations/available-services"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Blocks",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "blocks/introduction",
+              "blocks/types"
+            ]
+          },
+          {
+            "group": "AI Blocks",
+            "pages": [
+              "blocks/ai/text-generation",
+              "blocks/ai/image-generation",
+              "blocks/ai/music-generation",
+              "blocks/ai/video-generation",
+              "blocks/ai/code-execution"
+            ]
+          },
+          {
+            "group": "Data Blocks",
+            "pages": [
+              "blocks/data/manipulation",
+              "blocks/data/basic-operations",
+              "blocks/data/text-processing"
+            ]
+          },
+          {
+            "group": "Integration Blocks",
+            "pages": [
+              "blocks/integrations/airtable",
+              "blocks/integrations/discord",
+              "blocks/integrations/social-media",
+              "blocks/integrations/apis"
+            ]
+          },
+          {
+            "group": "Building Custom Blocks",
+            "pages": [
+              "blocks/custom/sdk-guide",
+              "blocks/custom/provider-config",
+              "blocks/custom/authentication",
+              "blocks/custom/testing"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/agents",
+              "api/executions",
+              "api/marketplace",
+              "api/integrations"
+            ]
+          },
+          {
+            "group": "WebSocket API",
+            "pages": [
+              "api/websocket/overview",
+              "api/websocket/events"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Classic",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "classic/introduction",
+              "classic/comparison"
+            ]
+          },
+          {
+            "group": "Forge",
+            "pages": [
+              "classic/forge/getting-started",
+              "classic/forge/building-agents"
+            ]
+          },
+          {
+            "group": "Benchmark",
+            "pages": [
+              "classic/benchmark/overview",
+              "classic/benchmark/running-tests"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Visual workflow builder with drag-and-drop interface",
+    "Pre-built agent marketplace",
+    "300+ AI models integration (OpenAI, Anthropic, Groq, Llama)",
+    "Autonomous continuous agents with trigger-based execution",
+    "Extensible block system for custom integrations",
+    "Self-hosted or cloud-hosted deployment options",
+    "Real-time monitoring and analytics",
+    "OAuth and API key management"
+  ],
+  "publicApiSurface": [
+    "POST /api/v1/agents - Create agent",
+    "GET /api/v1/agents/:id - Get agent details",
+    "POST /api/v1/agents/:id/execute - Execute agent",
+    "GET /api/v1/executions/:id - Get execution status",
+    "GET /api/v1/marketplace/agents - List marketplace agents",
+    "POST /api/v1/integrations/oauth - OAuth integration",
+    "WebSocket /ws - Real-time execution updates",
+    "Block SDK - ProviderBuilder, BlockSchema, Block base class",
+    "Frontend SDK - API hooks, graph builder components"
+  ]
+}
